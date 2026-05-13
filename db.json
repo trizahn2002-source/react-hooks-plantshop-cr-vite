@@ -41,6 +41,12 @@
       "name": "Fiddle Leaf Fig",
       "image": "./images/fiddle-leaf-fig.jpg",
       "price": 55
+    },
+    {
+      "id": "aef4",
+      "name": "Snake Plant",
+      "image": "https://www.google.com/imgres?q=types%20of%20plants&imgurl=https%3A%2F%2Fplanetdesert.com%2Fcdn%2Fshop%2Ffiles%2FMother-in-Law_s-Tounge-Sansevieria-trifasciata-jpj.jpg%3Fv%3D1706122535%26width%3D2400&imgrefurl=https%3A%2F%2Fplanetdesert.com%2Fcollections%2Fsnake-plant-sansevieria-varieties%3Fsrsltid%3DAfmBOooY4xbLfE3shFQI4T2JLTLAqctd8ILKdzdlPVTMhrtIevuZ8FvQ&docid=qQgOzc66KrVCyM&tbnid=imcXtQzRbLr8uM&vet=12ahUKEwi3iNGw97aUAxXUpP0HHYLiCZ4QnPAOegQIUxAB..i&w=1800&h=1800&hcb=2&ved=2ahUKEwi3iNGw97aUAxXUpP0HHYLiCZ4QnPAOegQIUxAB",
+      "price": "4.33"
     }
   ]
 }
